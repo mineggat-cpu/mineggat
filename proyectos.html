@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyectos · Mineggat</title>
+<meta name="description" content="Proyectos de Mineggat: Lanzora, CIFA y la web de Defensem l’Empordanet.">
+<meta name="theme-color" content="#0E1A33">
+<meta property="og:title" content="Proyectos · Mineggat">
+<meta property="og:description" content="Lanzora, CIFA y Defensem l’Empordanet.">
+<meta property="og:image" content="assets/lanzora.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F4FD8'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className="js"</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="projects">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><i aria-hidden="true"></i>Mineggat</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" data-i18n="menu">Menú</button>
+    <nav id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+        <li><a href="proyectos.html" aria-current="page" data-i18n="nav_projects">Proyectos</a></li>
+        <li><a href="contacto.html" data-i18n="nav_contact">Contacto</a></li>
+        <li>
+          <div class="lang" role="group" aria-label="Idioma / Language">
+            <button type="button" data-lang="es" aria-pressed="true">ES</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </li>
+        <li><a class="btn btn-primary btn-sm" href="contacto.html" data-i18n="nav_cta">Hablemos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="projects" id="proyectos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="lab2">02 // Proyectos</span>
+        <h2 data-i18n="projects_title">Proyectos en los que estoy metido</h2>
+      </div>
+
+      <div class="cards">
+        <article class="card reveal" style="--d:0s">
+          <div class="card-visual lz"><div class="logo-tile dark" data-initial="L"><img src="assets/lanzora.png" alt="Logo de Lanzora" width="300" height="300" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></div>
+          <div class="card-body">
+            <span class="tag" data-i18n="p1_tag">CEO</span>
+            <h3>Lanzora</h3>
+            <p data-i18n="p1_desc">Estudio de webs, bots de Discord, logos y videojuegos para proyectos y comunidades.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open="lanzora" data-i18n="more">Leer más</button>
+              <a class="btn btn-line btn-sm" data-link="lanzoraWeb" href="https://www.lanzora.net/" target="_blank" rel="noopener" data-i18n="visit">Visitar la web</a>
+              <a class="btn btn-line btn-sm" data-link="lanzoraDiscord" href="https://discord.gg/unMnWHZtvh" target="_blank" rel="noopener" data-i18n="discord">Discord</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:.12s">
+          <div class="card-visual cf"><div class="logo-tile pad" data-initial="C"><img src="assets/cifa.png" alt="Logo de CIFA" width="300" height="300" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></div>
+          <div class="card-body">
+            <span class="tag" data-i18n="p2_tag">CEO</span>
+            <h3>CIFA</h3>
+            <p data-i18n="p2_desc">Escuela con clases gratuitas para quien no puede pagar formación. La comunidad vive en Discord.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open="cifa" data-i18n="more">Leer más</button>
+              <a class="btn btn-line btn-sm" data-link="cifaDiscord" href="https://discord.gg/2cNKt9JVsZ" target="_blank" rel="noopener" data-i18n="discord">Discord</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" style="--d:.24s">
+          <div class="card-visual df" aria-hidden="true">
+            <div class="browser">
+              <div class="top"><i></i><i></i><i></i><span class="url">defensem.vercel.app</span></div>
+              <div class="body"><b></b><b></b><b></b><b></b></div>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="tag" data-i18n="p3_tag">Diseño y desarrollo web</span>
+            <h3>Defensem l’Empordanet</h3>
+            <p data-i18n="p3_desc">Web de la asociación Defensem l’Empordanet. La diseñé, la programé y la publiqué yo, de principio a fin.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open="defensem" data-i18n="more">Leer más</button>
+              <a class="btn btn-line btn-sm" data-link="defensemWeb" href="https://defensem.vercel.app/" target="_blank" rel="noopener" data-i18n="visit">Visitar la web</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> Mineggat</span>
+    <ul>
+      <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+      <li><a href="proyectos.html" data-i18n="nav_projects">Proyectos</a></li>
+      <li><a href="contacto.html" data-i18n="nav_contact">Contacto</a></li>
+    </ul>
+  </div>
+</footer>
+
+<dialog id="modal" aria-labelledby="mTitle">
+  <div class="modal-in">
+    <button type="button" class="m-close" id="mClose" aria-label="Cerrar" data-i18n-aria="close">✕</button>
+    <span class="tag" id="mTag"></span>
+    <h3 id="mTitle"></h3>
+    <div class="m-body" id="mBody"></div>
+    <div class="m-links" id="mLinks"></div>
+  </div>
+</dialog>
+
+<script src="main.js"></script>
+</body>
+</html>

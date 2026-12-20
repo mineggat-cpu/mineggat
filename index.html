@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mineggat · Webs, bots y comunidades</title>
+<meta name="description" content="Portafolio de Mineggat, CEO de Lanzora y CIFA. Webs a medida, bots de Discord, logos, videojuegos y comunidades.">
+<meta name="theme-color" content="#0E1A33">
+<meta property="og:title" content="Mineggat · Webs, bots y comunidades">
+<meta property="og:description" content="CEO de Lanzora y CIFA. Mira mis proyectos y contrátame.">
+<meta property="og:image" content="assets/lanzora.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F4FD8'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className="js"</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><i aria-hidden="true"></i>Mineggat</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" data-i18n="menu">Menú</button>
+    <nav id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html" aria-current="page" data-i18n="nav_home">Inicio</a></li>
+        <li><a href="proyectos.html" data-i18n="nav_projects">Proyectos</a></li>
+        <li><a href="contacto.html" data-i18n="nav_contact">Contacto</a></li>
+        <li>
+          <div class="lang" role="group" aria-label="Idioma / Language">
+            <button type="button" data-lang="es" aria-pressed="true">ES</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </li>
+        <li><a class="btn btn-primary btn-sm" href="contacto.html" data-i18n="nav_cta">Hablemos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Portada -->
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow on-dark rise" style="--d:.05s" data-i18n="lab1">01 // Inicio</span>
+        <h1 class="rise" style="--d:.12s">Mineggat<span>.</span></h1>
+        <p class="role rise" style="--d:.22s" data-i18n="role">CEO de Lanzora y CIFA</p>
+        <p class="tagline rise" style="--d:.32s" data-i18n="tagline">Me involucro en lo que haga falta para que tu proyecto crezca.</p>
+        <div class="cta rise" style="--d:.44s">
+          <a class="btn btn-primary" href="contacto.html" data-i18n="cta_hire">Contrátame</a>
+          <a class="btn btn-ghost" href="proyectos.html" data-i18n="cta_projects">Ver proyectos</a>
+        </div>
+      </div>
+      <div class="hero-logos" aria-hidden="true">
+        <div class="f1 rise" style="--d:.3s"><div class="bob"><div class="logo-tile dark tilt" data-initial="L"><img src="assets/lanzora.png" alt="" width="300" height="300" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></div></div>
+        <div class="f2 rise" style="--d:.5s"><div class="bob"><div class="logo-tile pad tilt" data-initial="C"><img src="assets/cifa.png" alt="" width="300" height="300" onerror="this.parentNode.classList.add('noimg');this.remove()"></div></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> Mineggat</span>
+    <ul>
+      <li><a href="index.html" data-i18n="nav_home">Inicio</a></li>
+      <li><a href="proyectos.html" data-i18n="nav_projects">Proyectos</a></li>
+      <li><a href="contacto.html" data-i18n="nav_contact">Contacto</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
